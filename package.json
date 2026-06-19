@@ -9,6 +9,8 @@
     "coveralls": "coveralls < coverage/lcov.info",
     "codecov": "codecov -f coverage/lcov.info",
     "build": "rimraf dist/ && rollup -c",
+    "prepack": "npm run build",
+    "test:package": "node scripts/verify-package-entrypoints.js",
     "dev": "rollup -c -w",
     "fix": "prettier-eslint --write index.js index.test.js",
     "lint": "eslint index.js index.test.js",
